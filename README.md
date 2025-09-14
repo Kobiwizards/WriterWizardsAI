@@ -1,0 +1,2 @@
+# WriterWizardsAI
+A humanizing tool
